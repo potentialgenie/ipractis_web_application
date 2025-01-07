@@ -22,6 +22,7 @@ const AboutYourselfLevelLanguage = ({
   return (
     <div className="flex items-end mt-10 gap-2">
       <Select
+        name="masteredLanguageLevel"
         label={
           <div className="mb-2">
             <span className="flex gap-1.5  items-center text-primary-color-P4 MT-SB-1">
